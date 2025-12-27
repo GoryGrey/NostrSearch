@@ -13,16 +13,22 @@ A production-grade Nostr indexing and search service. It crawls Nostr relays, in
   - **Observability**: Structured JSON logging for monitoring and debugging.
 - **Easy Setup**: Run locally via Python virtual environment or anywhere via Docker.
 
+## Documentation 📚
+
+- [API Reference](docs/API.md) - Detailed endpoint and response definitions.
+- [Architecture](docs/ARCHITECTURE.md) - Design overview and component breakdown.
+- [Development Guide](docs/DEVELOPMENT.md) - Setup, testing, and contribution tips.
+
 ## Architecture
 
 ```mermaid
 graph LR
-    Relay1[Nostr Relay] --> Indexer
-    Relay2[Nostr Relay] --> Indexer
-    Indexer --> DB[(SQLite + FTS5)]
-    DB --> API[FastAPI]
-    API --> Search[/search]
-    API --> Health[/health]
+    Relay1["Nostr Relay"] --> Indexer
+    Relay2["Nostr Relay"] --> Indexer
+    Indexer --> DB["SQLite + FTS5"]
+    DB --> API["FastAPI"]
+    API --> Search["/search"]
+    API --> Health["/health"]
 ```
 
 ## Local Setup (No Docker)
