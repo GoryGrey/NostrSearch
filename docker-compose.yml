@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  nostr-search:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+    environment:
+      - NOSTR_RELAYS=wss://relay.damus.io,wss://nos.lol,wss://relay.nostr.band
+      - DB_PATH=data/nostr_search.db
+    restart: always
