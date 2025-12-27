@@ -84,3 +84,10 @@ Run a live relay test:
 ```bash
 python -m tests.manual_test_live
 ```
+
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+---
+**Tags:** `nostr` `indexer` `search-engine` `fastapi` `sqlite` `fts5` `asyncio` `production-grade` `websockets` `python`
